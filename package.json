@@ -1,8 +1,12 @@
 {
   "name": "caffeine",
-  "version": "1.7.1",
+  "version": "1.7.2",
   "author": {
     "name": "gesslar"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gesslar/Caffeine.git"
   },
   "scripts": {
     "build": "npx -y @gesslar/muddy",

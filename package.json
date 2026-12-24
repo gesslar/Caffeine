@@ -15,6 +15,6 @@
   },
   "license": "0BSD",
   "devDependencies": {
-    "@gesslar/glu": "^3.1.0"
+    "@gesslar/glu": "^3.1.3"
   }
 }

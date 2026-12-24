@@ -1,18 +1,20 @@
 {
   "name": "caffeine",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "author": {
     "name": "gesslar"
   },
   "scripts": {
-    "build": "npx muddy",
-    "watch": "npx muddy -w",
-    "major": "npx muddy version major --package && npm i",
-    "minor": "npx muddy version minor --package && npm i",
-    "patch": "npx muddy version patch --package && npm i"
+    "build": "npx -y @gesslar/muddy",
+    "watch": "npx -y @gesslar/muddy -w",
+    "major": "npx -y @gesslar/muddy version major --package && npm i",
+    "minor": "npx -y @gesslar/muddy version minor --package && npm i",
+    "patch": "npx -y @gesslar/muddy version patch --package && npm i",
+    "update": "npx -y npm-check-updates -u && npm install && npm run glu",
+    "glu": "npm install @gesslar/glu@latest && cp node_modules/@gesslar/glu/build/Glu-single.lua src/resources/vendor/Glu-single.lua"
   },
   "license": "0BSD",
   "devDependencies": {
-    "@gesslar/muddy": "^3.2.2"
+    "@gesslar/glu": "^3.1.0"
   }
 }
